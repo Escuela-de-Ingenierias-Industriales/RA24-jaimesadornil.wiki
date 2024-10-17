@@ -13,7 +13,7 @@ $$
 L \frac{di}{dt} = -Ri + V - e \implies \frac{di}{dt} = \frac{1}{L} \left( -Ri + V - k \frac{d\theta}{dt} \right), \quad \text{debido a que} \, e = k \frac{d\theta}{dt}
 $$
 
-
+Se despeja el valor de la tensión de salida para dejarla en función de la constante k en la parte eléctrica.
 
 
 
@@ -24,7 +24,7 @@ $$
 J \frac{d^2\theta}{dt^2} = T - b \frac{d\theta}{dt} \implies \frac{d^2\theta}{dt^2} = \frac{1}{J} \left( k i - b \frac{d\theta}{dt} \right), \quad \text{debido a que} \, T = k i
 $$
 
-
+Se sustituye ek valor de T para dejarla en función de la constante del motor K y de la corriente de armadura.
 
 # 3. ¿Cuales son las especificaciones del motor EMG 30?
 
@@ -37,7 +37,18 @@ $$
 - **Fricción viscosa (B):** 0.0389 N·m/(rad·s)
 - **Constante de par motor (Km):** 0.8932 N·m/A
 
-4. ¿Cómo se resuelve una ecuación diferencia mediante simulink?
+# 4. ¿Cómo se resuelve una ecuación diferencia mediante simulink?
 Se despeja la derivada de mayor grado e integrar al otro lado de la igualdad con el **bloque integrator**.
 
+5. ¿Qué tipo de entrada tendrá la ecuación diferencial?
+Una de tipo step de voltaje.
+
+![image](https://github.com/user-attachments/assets/5c5d268c-f005-4e74-82d2-58a19fda8432)
+
+6. ¿Qué tipo de salida tendrá la ecuación diferencial?
+ Una salida en función del tiempo de valor velocidad.
+7. ¿ Qué bloque se utilizara para mostrar la salida?
+Un scope.
+
+![image](https://github.com/user-attachments/assets/a92c0ee8-47d0-4362-8fbb-9c8101a914f1)
 
