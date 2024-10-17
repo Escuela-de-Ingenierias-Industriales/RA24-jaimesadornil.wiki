@@ -38,27 +38,41 @@ Se sustituye ek valor de T para dejarla en función de la constante del motor K 
 - **Constante de par motor (Km):** 0.8932 N·m/A
 
 # 4. ¿Cómo se resuelve una ecuación diferencia mediante simulink?
+
 Se despeja la derivada de mayor grado e integrar al otro lado de la igualdad con el **bloque integrator**.
 
-5. ¿Qué tipo de entrada tendrá la ecuación diferencial?
+![image](https://github.com/user-attachments/assets/0b7991fb-f215-4e4a-9425-adb42cd54004)
+
+
+
+# 5. ¿Qué tipo de entrada tendrá la ecuación diferencial?
+
 Una de tipo step de voltaje.
 
 ![image](https://github.com/user-attachments/assets/5c5d268c-f005-4e74-82d2-58a19fda8432)
 
-6. ¿Qué tipo de salida tendrá la ecuación diferencial?
+# 6. ¿Qué tipo de salida tendrá la ecuación diferencial?
+
  Una salida en función del tiempo de valor velocidad.
-7. ¿ Qué bloque se utilizara para mostrar la salida?
+# 7. ¿ Qué bloque se utilizara para mostrar la salida?
+
 Un scope.
 
 ![image](https://github.com/user-attachments/assets/a92c0ee8-47d0-4362-8fbb-9c8101a914f1)
 
-8. ¿Qué bloque se utilizara para generar la derivada?
+# 8. ¿Qué bloque se utilizara para generar la derivada?
+
 Un bloque sumador.
+
 ![image](https://github.com/user-attachments/assets/f3f838d4-f1bf-488f-966e-a249009a8c7b)
 
 = di/dt
-9. ¿Qúe bloque se utilizará para generar las constantes?
+# 9. ¿Qúe bloque se utilizará para generar las constantes?
+
 Un bloque gain.
+
 ![image](https://github.com/user-attachments/assets/bd73916b-6df0-4ec0-9f09-863771a2d715)
 
-10.
+# 10. ¿Cómo relacionaremos la parte eléctrica y la parte mecánica?
+
+La k relaciona la salida de cada parte con la entrada a la otra.
