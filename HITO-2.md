@@ -52,3 +52,13 @@ Un scope.
 
 ![image](https://github.com/user-attachments/assets/a92c0ee8-47d0-4362-8fbb-9c8101a914f1)
 
+8. ¿Qué bloque se utilizara para generar la derivada?
+Un bloque sumador.
+![image](https://github.com/user-attachments/assets/f3f838d4-f1bf-488f-966e-a249009a8c7b)
+
+= di/dt
+9. ¿Qúe bloque se utilizará para generar las constantes?
+Un bloque gain.
+![image](https://github.com/user-attachments/assets/bd73916b-6df0-4ec0-9f09-863771a2d715)
+
+10.
