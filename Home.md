@@ -1,4 +1,8 @@
 # Wiki Personal Jaime Sadornil Aparicio 
+
+![jaime_dni_size](https://github.com/user-attachments/assets/08e68d24-4c99-4a5c-b7ca-aa6f8878a0ce)
+
+
 ## Hito 1
 
 [Tópicos hito 1](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-HIto-1)
