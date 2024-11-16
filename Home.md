@@ -19,3 +19,7 @@ Video sobre el estudio de las partes del robot PIERO_DIY: dispositivos y cablead
 ## Hito 3
 
 [Tópicos Hito 3](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-3)
+
+## Hito 4
+
+[Tópicos Hito 4](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-4)
