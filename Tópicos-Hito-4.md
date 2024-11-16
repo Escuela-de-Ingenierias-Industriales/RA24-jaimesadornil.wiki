@@ -22,3 +22,6 @@ En los sistemas continuos, se requiere que los polos estén ubicados dentro de l
 
 ### 8- ¿Cómo será el análisis de estabilidad según el sistema discreto?
 En los sistemas discretos, el sistema será estable si los polos se encuentran dentro del círculo, en el límite de la estabilidad sis se encuentran sobre el círculo, e inestables si están fuera del círculo.
+
+### Referencias
+https://www.uv.es/soriae/tema_3_pds.pdf
