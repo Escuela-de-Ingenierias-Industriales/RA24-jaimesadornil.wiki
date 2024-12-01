@@ -2,6 +2,8 @@
 
 ![jaime_dni_size](https://github.com/user-attachments/assets/08e68d24-4c99-4a5c-b7ca-aa6f8878a0ce)
 
+# Construcción de mi PIERO:
+[Documentación de construcción de mi PIERO](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Documentaci%C3%B3n-de-la-construcci%C3%B3n-de-mi-PIERO)
 
 ## Hito 1
 
