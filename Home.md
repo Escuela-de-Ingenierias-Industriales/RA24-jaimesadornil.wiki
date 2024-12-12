@@ -30,6 +30,8 @@ VIDEOS:
 
 VIDEOS:
 
+[Piero va recto controlado](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO-va-recto-controlado)
+
 ## Hito 4
 
 [Tópicos Hito 4](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-4)
