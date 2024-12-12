@@ -1,5 +1,5 @@
 # Wiki Personal Jaime Sadornil Aparicio 
-¡Hola! 🙋‍♂️ Este es mi espacio personal donde documento cronológicamente todos los trabajos y proyectos que realizo en la asignatura de Regulación Automática. Aquí encontrarás los hitos del curso, desde el Hito 1 al Hito 4, organizados de manera clara y detallada.
+¡Hola! 🙋‍♂️ Este es mi espacio personal donde documento cronológicamente todos los trabajos y proyectos que realizo en la asignatura de Regulación Automática. Aquí encontrarás los hitos del curso, desde el Hito 1 al Hito 4, organizados de manera clara y detallada._
 
 Además, este wiki también funciona como un diario donde registro nuestras actividades, tanto en clase como en casa, incluyendo aprendizajes, avances y reflexiones sobre los temas que vamos trabajando. 
 
@@ -8,39 +8,40 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 # Construcción de mi PIERO:
 [Documentación de construcción de mi PIERO](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Documentaci%C3%B3n-de-la-construcci%C3%B3n-de-mi-PIERO)
 
-## Hito 1
+## **Hito 1**
 
 [Tópicos hito 1](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-HIto-1)
 
-VIDEOS:
+**VIDEOS:**
 
-Video sobre el estudio de las partes del robot PIERO_DIY: dispositivos y cableado:
-* [Actividad: V1](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/VIDEO:-%C2%B7Estudio-de-las-partes-del-robot-PIERO_DIY:-dispositivos-y-cableado.)
+> Video sobre el estudio de las partes del robot PIERO_DIY: dispositivos y cableado:
+> * [Actividad: V1](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/VIDEO:-%C2%B7Estudio-de-las-partes-del-robot-PIERO_DIY:-dispositivos-y-cableado.)
+> [Evita Paredes](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Evita-Paredes)
 
-## Hito 2
+## **Hito 2**
 
 [Tópicos HIto 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-2)
 
-VIDEOS:
+**VIDEOS:**
 
-[Zonas Muertas](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Zonas-Muertas)
+> [Zonas Muertas](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Zonas-Muertas)
 
-[Gráfica escalón](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1fica-escal%C3%B3n)
+> [Gráfica escalón](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1fica-escal%C3%B3n)
 
-[Videotutorial Primera Tarea Hito 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Videotutorial-Primera-tarea-del-hito-2)
+> [Videotutorial Primera Tarea Hito 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Videotutorial-Primera-tarea-del-hito-2)
 
-## Hito 3
+## **Hito 3**
 
 [Tópicos Hito 3](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-3)
 
-VIDEOS:
+**VIDEOS:**
 
-[Piero va recto controlado](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO-va-recto-controlado)
+> [Piero va recto controlado](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO-va-recto-controlado)
 
-## Hito 4
+## **Hito 4**
 
 [Tópicos Hito 4](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-4)
 
-VIDEOS:
+**VIDEOS:**
 
-[PIERO 1 Metro](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO1METRO)
+> [PIERO 1 Metro](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO1METRO)
