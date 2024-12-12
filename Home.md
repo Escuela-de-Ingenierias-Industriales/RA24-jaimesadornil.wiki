@@ -22,6 +22,7 @@ Video sobre el estudio de las partes del robot PIERO_DIY: dispositivos y cablead
 
 VIDEOS:
 
+https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1fica-escal%C3%B3n
 [Videotutorial Primera Tarea Hito 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Videotutorial-Primera-tarea-del-hito-2)
 
 ## Hito 3
