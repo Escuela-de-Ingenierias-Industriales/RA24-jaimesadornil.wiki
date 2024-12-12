@@ -1,4 +1,5 @@
 # Wiki Personal Jaime Sadornil Aparicio 
+Hola! Este es mi 
 
 ![jaime_dni_size](https://github.com/user-attachments/assets/08e68d24-4c99-4a5c-b7ca-aa6f8878a0ce)
 
