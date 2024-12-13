@@ -28,6 +28,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 > [Gráfica escalón](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1fica-escal%C3%B3n)
 
+> [Piero se mueve en línea recta](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO-va-recto-controlado)
+
 > [Videotutorial Primera Tarea Hito 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Videotutorial-Primera-tarea-del-hito-2)
 
 ## **Hito 3**
@@ -36,7 +38,7 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 **VIDEOS:**
 
-> [Piero va recto controlado](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO-va-recto-controlado)
+
 
 ## **Hito 4**
 
