@@ -30,7 +30,6 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 **VIDEOS:**
 
-**PECHAKUCHA:**
 > [Zonas Muertas](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Zonas-Muertas)
 
 > [Gráfica escalón](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1fica-escal%C3%B3n)
@@ -39,6 +38,7 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 > [Videotutorial Primera Tarea Hito 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Videotutorial-Primera-tarea-del-hito-2)
 
+**PECHAKUCHA:**
 ## **Hito 3**
 
 * [Tópicos Hito 3](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-3)
