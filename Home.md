@@ -39,6 +39,9 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 > [Videotutorial Primera Tarea Hito 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Videotutorial-Primera-tarea-del-hito-2)
 
 **PECHAKUCHA:**
+
+[PECHAKUCHA HITO 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PECHAKUCHA-2)
+
 ## **Hito 3**
 
 * [Tópicos Hito 3](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-3)
@@ -48,7 +51,7 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 **PECHAKUCHA:**
 
-https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PECHAKUCHA-HITO-3
+[PECHAKUCHA HITO 3](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PECHAKUCHA-HITO-3)
 
 ## **Hito 4**
 
