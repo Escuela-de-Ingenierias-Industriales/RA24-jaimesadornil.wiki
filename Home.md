@@ -51,3 +51,5 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 **VIDEOS:**
 
 > [PIERO 1 Metro](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO1METRO)
+
+> [Piero vuelta 10s](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO-vuelta-10-segundos)
