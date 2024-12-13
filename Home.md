@@ -1,5 +1,5 @@
 # Wiki Personal Jaime Sadornil Aparicio 
-¡Hola! 🙋‍♂️ Este es mi espacio personal donde documento cronológicamente todos los trabajos y proyectos que realizo en la asignatura de Regulación Automática. Aquí encontrarás los hitos del curso, desde el Hito 1 al Hito 4, organizados de manera clara y detallada._
+¡Hola! 🙋‍♂️ Este es mi espacio personal donde documento cronológicamente todos los trabajos y proyectos que realizo en la asignatura de Regulación Automática. Aquí encontrarás los hitos del curso, desde el Hito 1 al Hito 4, organizados de manera clara y detallada.
 
 Además, este wiki también funciona como un diario donde registro nuestras actividades, tanto en clase como en casa, incluyendo aprendizajes, avances y reflexiones sobre los temas que vamos trabajando. 
 
