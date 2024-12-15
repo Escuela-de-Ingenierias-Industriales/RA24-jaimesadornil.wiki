@@ -68,6 +68,10 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 > [PIero gira 360º](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERRO-gira-360%C2%BA)
 
 **PECHAKUCHA:**
+
+
 ## Notas Personales
+
+[Configuración XCP on SERIAL](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Configuraci%C3%B3n-XCP-on-SERIAL)
 
 [Indicendete 11/12/2024](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Incidente-con-la-tarjeta-11-12-2024)
