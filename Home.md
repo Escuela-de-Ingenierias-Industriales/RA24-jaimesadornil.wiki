@@ -1,5 +1,5 @@
 # Wiki Personal Jaime Sadornil Aparicio 
-¡Hola! 🙋‍♂️ Este es mi espacio personal donde documento cronológicamente todos los trabajos y proyectos que realizo en la asignatura de Regulación Automática. Aquí encontrarás los hitos del curso, desde el Hito 1 al Hito 4, organizados de manera clara y detallada.
+¡Hola! 🙋‍♂️ Este es mi espacio personal donde documento cronológicamente todos los trabajos y proyectos que realizo en la asignatura de Regulación Automática. Aquí encontrarás los hitos del curso, desde el Hito 1 al Hito 4, organizados de manera clara y detallada. Con ello, conseguiremos que mediante la implementación de todos ellos, PIERO salga de clase como objetivo final.
 
 Además, este wiki también funciona como un diario donde registro nuestras actividades, tanto en clase como en casa, incluyendo aprendizajes, avances y reflexiones sobre los temas que vamos trabajando. 
 
@@ -70,6 +70,14 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 > [PIERO sale de clase](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO-sale-de-clase)
 
 **PECHAKUCHA:**
+
+[PECHAKUCHA HITO 4](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PECHAKUCHA-HITO-4)
+
+### ✅Objetivo final: PIERO sale de clase conseguido✅
+
+
+https://github.com/user-attachments/assets/a954e532-8f60-428f-934d-8560575f5c62
+
 
 
 ## Notas Personales
