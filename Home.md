@@ -67,6 +67,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 > [PIero gira 360º](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERRO-gira-360%C2%BA)
 
+> [PIERO sale de clase](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO-sale-de-clase)
+
 **PECHAKUCHA:**
 
 
