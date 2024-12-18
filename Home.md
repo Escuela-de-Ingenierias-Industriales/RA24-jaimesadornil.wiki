@@ -1,3 +1,4 @@
+
 # Wiki Personal Jaime Sadornil Aparicio 
 ¡Hola! 🙋‍♂️ Este es mi espacio personal donde documento cronológicamente todos los trabajos y proyectos que realizo en la asignatura de Regulación Automática. Aquí encontrarás los hitos del curso, desde el Hito 1 al Hito 4, organizados de manera clara y detallada. Con ello, conseguiremos que mediante la implementación de todos ellos, PIERO salga de clase como objetivo final.
 
@@ -8,7 +9,7 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 # Construcción de mi PIERO:
 * [Documentación de construcción de mi PIERO](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Documentaci%C3%B3n-de-la-construcci%C3%B3n-de-mi-PIERO)
 
-## **Hito 1**
+## ⚪ **Hito 1**
 
 * [Certificado Simulink Onramp](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Certificado-Simulink-Onramp)
 
@@ -24,7 +25,7 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 [PECHAJUCHA HITO 1](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PECHAKUCHA-HITO-1)
 
-## **Hito 2**
+## ⚪**Hito 2**
 
 * [Tópicos HIto 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-2)
 
@@ -44,7 +45,7 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 [PECHAKUCHA HITO 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PECHAKUCHA-2)
 
-## **Hito 3**
+## ⚪**Hito 3**
 
 * [Tópicos Hito 3](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-3)
 
@@ -55,7 +56,7 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 [PECHAKUCHA HITO 3](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PECHAKUCHA-HITO-3)
 
-## **Hito 4**
+## ⚪**Hito 4**
 
 * [Tópicos Hito 4](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-4)
 
