@@ -51,6 +51,7 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 **VIDEOS:**
 
+[CONTROL BUCLE CERRADO](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/CONTROL-BUCLE-CERRADO-2-VIDEOS)
 
 **PECHAKUCHA:**
 
