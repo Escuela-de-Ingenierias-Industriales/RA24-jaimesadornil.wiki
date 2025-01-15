@@ -63,6 +63,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 * [Tópicos Hito 4](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-4)
 
+* [ Funciones de trasferencias discretas y/o su cálculo](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Funciones-de-trasferencias-discretas-y-o-su-c%C3%A1lculo)
+
 **VIDEOS:**
 
 > [PIERO 1 Metro](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO1METRO)
