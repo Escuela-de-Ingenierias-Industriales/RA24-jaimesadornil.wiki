@@ -59,6 +59,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 ## ⚪**Hito 4**
 
+**DOCUMENTACIÓN:**
+
 * [Tópicos Hito 4](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-4)
 
 **VIDEOS:**
