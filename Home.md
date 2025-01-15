@@ -71,6 +71,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 * [Gráfica del camino XY saliendo de clase con los 3 giros de 90º.](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1fica-del-camino-XY-saliendo-de-clase-con-los-3-giros-de-90%C2%BA.)
 
+* [ El modelo cinemático utiliza el producto matricial explicado en clase en las transparencias y/o  aparece el parámetro de distancia entre ruedas como variable definida en los callbacks](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Modelo-cinem%C3%A1tico-y-distancia-entre-ruedas)
+
 **VIDEOS:**
 
 > [PIERO 1 Metro](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO1METRO)
