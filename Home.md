@@ -35,6 +35,9 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 * [Certificado Simscape Onramp](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Certificado-SImscape)
 
+* [Funciones de transferencia obtenidas](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Funciones-de-transferencia-obtenidas)
+
+
 **VIDEOS:**
 
 > [Zonas Muertas](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Zonas-Muertas)
