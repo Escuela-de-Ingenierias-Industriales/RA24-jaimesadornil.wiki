@@ -11,6 +11,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 ## ⚪ **Hito 1**
 
+**DOCUMENTACIÓN:**
+
 * [Certificado Simulink Onramp](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Certificado-Simulink-Onramp)
 
 * [Tópicos hito 1](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-HIto-1)
@@ -27,6 +29,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 ## ⚪**Hito 2**
 
+**DOCUMENTACIÓN:**
+
 * [Tópicos HIto 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-2)
 
 * [Certificado Simscape Onramp](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Certificado-SImscape)
@@ -37,7 +41,7 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 > [Gráfica escalón](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1fica-escal%C3%B3n)
 
-> [Piero se mueve en línea recta](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO-va-recto-controlado)
+> [Piero se mueve en línea recta](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Video-del-control-en-Bucle-Abierto-con-el-robot-movi%C3%A9ndose-en-l%C3%ADnea)
 
 > [Videotutorial Primera Tarea Hito 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Videotutorial-Primera-tarea-del-hito-2)
 
@@ -46,6 +50,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 [PECHAKUCHA HITO 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PECHAKUCHA-2)
 
 ## ⚪**Hito 3**
+
+**DOCUMENTACIÓN:**
 
 * [Tópicos Hito 3](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-3)
 
