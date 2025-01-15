@@ -112,3 +112,5 @@ https://github.com/user-attachments/assets/a954e532-8f60-428f-934d-8560575f5c62
 [Configuración XCP on SERIAL](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Configuraci%C3%B3n-XCP-on-SERIAL)
 
 [Indicendete 11/12/2024](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Incidente-con-la-tarjeta-11-12-2024)
+
+[Proyecto zip](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Proyecto.mlproj)
