@@ -29,7 +29,7 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 * [Tópicos HIto 2](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-2)
 
-* [Certificado Simscape Onramp](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/_new)
+* [Certificado Simscape Onramp](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Certificado-SImscape)
 
 **VIDEOS:**
 
