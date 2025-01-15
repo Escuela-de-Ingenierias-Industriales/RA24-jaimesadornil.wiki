@@ -69,6 +69,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 * [Gráficas de los controladores de posición cumpliendo las especificaciones.](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1ficas-de-los-controladores-de-posici%C3%B3n-cumpliendo-las-especificaciones.)
 
+* [Gráfica del camino XY saliendo de clase con los 3 giros de 90º.](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1fica-del-camino-XY-saliendo-de-clase-con-los-3-giros-de-90%C2%BA.)
+
 **VIDEOS:**
 
 > [PIERO 1 Metro](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO1METRO)
