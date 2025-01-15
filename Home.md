@@ -65,6 +65,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 * [ Funciones de trasferencias discretas y/o su cálculo](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Funciones-de-trasferencias-discretas-y-o-su-c%C3%A1lculo)
 
+* [Gráficas de los controladores de velocidad discretos sincronizados](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1ficas-de-los-controladores-de-velocidad-discretos-sincronizados)
+
 **VIDEOS:**
 
 > [PIERO 1 Metro](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO1METRO)
