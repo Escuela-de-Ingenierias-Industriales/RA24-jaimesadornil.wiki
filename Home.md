@@ -67,6 +67,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 * [Gráficas de los controladores de velocidad discretos sincronizados](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1ficas-de-los-controladores-de-velocidad-discretos-sincronizados)
 
+* [Gráficas de los controladores de posición cumpliendo las especificaciones.](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1ficas-de-los-controladores-de-posici%C3%B3n-cumpliendo-las-especificaciones.)
+
 **VIDEOS:**
 
 > [PIERO 1 Metro](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/PIERO1METRO)
