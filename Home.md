@@ -17,6 +17,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 * [Tópicos hito 1](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-HIto-1)
 
+* [Video luces parpadean](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Video-Luces-parpadean)
+
 **VIDEOS:**
 
 > [Dispositivos y cableado](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/VIDEO:-%C2%B7Estudio-de-las-partes-del-robot-PIERO_DIY:-dispositivos-y-cableado.)
