@@ -6,13 +6,40 @@ Importamos los datos del vector PWM que habremos obtenido anteriormente:
 
 ![image](https://github.com/user-attachments/assets/c8476b55-c0fe-41f5-a827-fcc8d1d8b66f)
 
-Importamos los valores en forma de vector obtenidos anteriormente, y seleccionamos un rango de las gráficas, tanto para la rueda derecha como para la izqueirda. Posteriormente lo introducimos en working data y vamos variando el número de ceros y polos hasta que consigamos las funcinones de transferencia que queramos.
 
-![image](https://github.com/user-attachments/assets/0866363d-7e68-483c-9cd4-5a763adafce4)
+![image](https://github.com/user-attachments/assets/2eef63ca-86c1-43de-871c-60ae53a6e4f2)
 
-Escojemos las que mejor se ajustan al modelo.
-Cojemos la rosa para la izquierda y la roja para la derecha:
+TIME PLOT:
 
-![image](https://github.com/user-attachments/assets/9de00a59-703c-4872-a644-dcf573f5ff9b)
-![image](https://github.com/user-attachments/assets/e3f44c0f-847d-45f4-8d90-918853210642)
+![image](https://github.com/user-attachments/assets/c5915b1a-df35-40f5-87c2-1151c1568c7a)
+
+Seleccionamos un rango tanto para la derecha como para la izquierda:
+
+![image](https://github.com/user-attachments/assets/a8f75c49-14c6-4989-801c-2ec8ef1fab79)
+
+![image](https://github.com/user-attachments/assets/691d0d28-880a-413f-962b-4fdb9ef24d45)
+
+Le hemos quitado la zona de salida de punto muerto:
+
+![image](https://github.com/user-attachments/assets/0bd576df-7baf-487a-9872-627f3fbfa42f)
+
+Ahora variamos el numero de ceros y polos tanto para la rueda izquierda como para la derecha para ver cual se ajusta mas a nuestro modelo.
+
+Rueda izquierda: Como todas son bastante parecidas, nos quedamos con la mas simple. La de un polo LA ROJA:
+
+![image](https://github.com/user-attachments/assets/e1682f87-04e0-4246-9014-baf7504e5c8f)
+
+Rueda derecha: cogemos la azul cian:
+
+![image](https://github.com/user-attachments/assets/997952eb-90ee-4d90-8041-090a116dc77f)
+
+
+![image](https://github.com/user-attachments/assets/af97f215-09c6-472a-9474-9a0ca122f27b)
+
+
+Las llevamos al worspace y vemos sus valores:
+
+
+
+
 
