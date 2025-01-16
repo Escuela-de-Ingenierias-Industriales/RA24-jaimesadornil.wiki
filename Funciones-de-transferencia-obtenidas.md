@@ -39,6 +39,14 @@ Rueda derecha: cogemos la azul cian:
 
 Las llevamos al worspace y vemos sus valores:
 
+![image](https://github.com/user-attachments/assets/3c1e2fba-82fe-4c02-9e6a-eba5fb1c0ff6)
+
+
+![image](https://github.com/user-attachments/assets/65c74766-b672-4ef9-a819-37ebc51c2a0c)
+
+![image](https://github.com/user-attachments/assets/39847618-b6d1-4fe6-b4b1-50348d59f418)
+
+
 
 
 
