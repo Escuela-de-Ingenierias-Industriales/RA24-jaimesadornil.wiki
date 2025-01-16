@@ -1,4 +1,5 @@
-d= 0,206
+d= 0,205
 
-![image](https://github.com/user-attachments/assets/8f908a8f-12f4-4c36-ae04-13c7c2dba78d)
+![image](https://github.com/user-attachments/assets/16b553f2-87d5-4a6f-ae8b-36125372572f)
+
 
