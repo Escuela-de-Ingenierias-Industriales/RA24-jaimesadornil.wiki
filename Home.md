@@ -37,6 +37,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 * [Certificado Simscape Onramp](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Certificado-SImscape)
 
+* [VECTOR PWM ](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Vector-PWM-para-las-funciones-de-transferencia)
+
 * [Funciones de transferencia obtenidas](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Funciones-de-transferencia-obtenidas)
 
 * [Valores de zona muerta y saturación para los dos motores.](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Valores-de-zona-muerta-y-saturaci%C3%B3n-para-los-dos-motores.)
