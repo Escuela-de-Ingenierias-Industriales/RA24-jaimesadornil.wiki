@@ -1,3 +1,4 @@
-d= 0,194
+d= 0,206
 
-![image](https://github.com/user-attachments/assets/9ff067f4-399c-4b9a-a5af-e2217f6fac9e)
+![image](https://github.com/user-attachments/assets/8f908a8f-12f4-4c36-ae04-13c7c2dba78d)
+
