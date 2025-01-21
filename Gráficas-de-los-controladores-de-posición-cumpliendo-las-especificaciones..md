@@ -11,9 +11,8 @@ Sobreoscilación < 2%
 
 Rueda izquierda:
 
-![image](https://github.com/user-attachments/assets/de6b8348-8c60-44fb-a8c1-b9a4d3f853ab)
-
+![image](https://github.com/user-attachments/assets/f31d4cb1-df43-48d9-8992-29577299fdc6)
 
 Rueda derecha:
 
-![image](https://github.com/user-attachments/assets/7bac7e61-ad29-4ceb-bd8e-4b77f5a26ad1)
+![image](https://github.com/user-attachments/assets/3069dbd6-e4ae-49dd-ad73-ef843f8c3342)
