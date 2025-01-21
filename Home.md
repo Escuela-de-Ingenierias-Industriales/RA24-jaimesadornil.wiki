@@ -64,6 +64,8 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 * [Tópicos Hito 3](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/T%C3%B3picos-Hito-3)
 
+* [Gráficas de los dos controladores de velocidad sincronizados](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1ficas-de-los-dos-controladores-de-velocidad-sincronizados-(equilibrado-de-ruedas,-mismos-valores-ante-un-escal%C3%B3n-unitario)-cumpliendo-las-especificaciones.)
+
 **VIDEOS:**
 
 [CONTROL BUCLE CERRADO](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/CONTROL-BUCLE-CERRADO-2-VIDEOS)
