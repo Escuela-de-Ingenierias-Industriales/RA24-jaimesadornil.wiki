@@ -1,6 +1,6 @@
 System identification:
 
-![image](https://github.com/user-attachments/assets/aac39c35-15c4-46a8-86b1-7c9a571cf49a)
+![image](https://github.com/user-attachments/assets/4e430843-dcc1-4173-babb-414ae971b6be)
 
 Rueda izquierda:
 
