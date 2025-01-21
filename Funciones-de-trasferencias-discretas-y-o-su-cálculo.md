@@ -4,13 +4,15 @@ System identification:
 
 Rueda izquierda:
 
-![image](https://github.com/user-attachments/assets/6401f11b-5350-4141-95c3-ff1586d23765)
-![image](https://github.com/user-attachments/assets/2b215781-2b26-4a50-a1de-ee395500cbec)
+Nos quedamos con la NARANJA ya que son muy parecidas y esta es la mas sencilla.
+
+![image](https://github.com/user-attachments/assets/d129a450-a221-46d2-8ce1-d95e8e8324e5)
+![image](https://github.com/user-attachments/assets/ae8fee81-1b80-46e0-a3d1-f9e3e7381844)
 
 Rueda derecha:
+Me quedo con la VERDE.
 
-![image](https://github.com/user-attachments/assets/a2d02139-6550-4acd-8249-02b13c6b30f1)
-
-![image](https://github.com/user-attachments/assets/d2ac1daa-8f49-48da-a0a3-652281979f16)
+![image](https://github.com/user-attachments/assets/ac83c5b8-2f28-4d09-a850-83fc04f3a6af)
+![image](https://github.com/user-attachments/assets/be7a78c7-6a0a-4e04-bf9b-e2f351638b33)
 
 
