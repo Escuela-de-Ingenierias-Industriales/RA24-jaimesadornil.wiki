@@ -2,9 +2,9 @@ especificaciones de 0.55 tiempo establecimiento, tiempo de subida > 0.3 y sobreo
 
 Rueda izquierda:
 
-![image](https://github.com/user-attachments/assets/dfb2a01c-b2de-4ddf-98c8-3d55a59767f8)
+![image](https://github.com/user-attachments/assets/6b695cd1-da08-4c10-88ba-d34297ca50d8)
 
 
 Rueda derecha:
 
-![image](https://github.com/user-attachments/assets/cca4a0d0-cdf0-441e-9917-22f776ff5a7a)
+![image](https://github.com/user-attachments/assets/c3b0e557-0704-42dc-b85d-199edd4f0285)
