@@ -29,12 +29,12 @@ Rueda izquierda: Como todas son bastante parecidas, nos quedamos con la mas simp
 
 ![image](https://github.com/user-attachments/assets/e1682f87-04e0-4246-9014-baf7504e5c8f)
 
-Rueda derecha: cogemos la azul cian:
+Rueda derecha: comparamos con la rueda derecha y cogemos la azul celeste (tfcha10):
 
-![image](https://github.com/user-attachments/assets/997952eb-90ee-4d90-8041-090a116dc77f)
+![image](https://github.com/user-attachments/assets/17f27803-40fb-44f8-8a2a-bc923015cd28)
 
 
-![image](https://github.com/user-attachments/assets/af97f215-09c6-472a-9474-9a0ca122f27b)
+![image](https://github.com/user-attachments/assets/b96ef0c4-3791-4b6e-b990-905cd3229da2)
 
 
 Las llevamos al worspace y vemos sus valores:
