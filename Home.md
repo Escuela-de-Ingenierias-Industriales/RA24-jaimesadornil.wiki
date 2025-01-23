@@ -84,11 +84,11 @@ Además, este wiki también funciona como un diario donde registro nuestras acti
 
 * [ Funciones de trasferencias discretas y/o su cálculo](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Funciones-de-trasferencias-discretas-y-o-su-c%C3%A1lculo)
 
+* [Gráficas de los controladores de posición cumpliendo las especificaciones.](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1ficas-de-los-controladores-de-posici%C3%B3n-cumpliendo-las-especificaciones.)
+
 * [Gráfica del controlador de velocidad angular cumpliendo las especificaciones.](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1ficas-de-los-controladores-de-velocidad-angular)
 
 * [ Gráficas de los controladores de velocidad discretos sincronizados ](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1ficas-de-los-controladores-de-velocidad-discretos-sincronizados-(mismos-valores-ante-un-escal%C3%B3n-unitario)-cumpliendo-las-especificaciones-del-hito3)
-
-* [Gráficas de los controladores de posición cumpliendo las especificaciones.](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1ficas-de-los-controladores-de-posici%C3%B3n-cumpliendo-las-especificaciones.)
 
 * [Gráfica del camino XY saliendo de clase con los 3 giros de 90º.](https://github.com/Escuela-de-Ingenierias-Industriales/RA24-jaimesadornil/wiki/Gr%C3%A1fica-del-camino-XY-saliendo-de-clase-con-los-3-giros-de-90%C2%BA.)
 
